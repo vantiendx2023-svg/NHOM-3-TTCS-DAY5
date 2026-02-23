@@ -1,0 +1,19 @@
+08:58:11 **** Incremental Build of configuration Debug for project Bai6 ****
+make -j16 all 
+arm-none-eabi-gcc -o "Bai6.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"G:\STM32\DAY5\Bai6\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="Bai6.map" -Wl,--gc-sections -static -L"G:\THCS C\TAI LIEU\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: Bai6.elf
+ 
+arm-none-eabi-size   Bai6.elf 
+arm-none-eabi-objdump -h -S  Bai6.elf  > "Bai6.list"
+arm-none-eabi-objcopy  -O binary  Bai6.elf  "Bai6.bin"
+   text	   data	    bss	    dec	    hex	filename
+   1644	      8	   1576	   3228	    c9c	Bai6.elf
+Finished building: default.size.stdout
+ 
+Finished building: Bai6.bin
+Finished building: Bai6.list
+ 
+ 
+
+08:58:13 Build Finished. 0 errors, 0 warnings. (took 1s.522ms)
+

@@ -1,0 +1,33 @@
+!SESSION 2026-02-23 07:18:46.762 -----------------------------------------------
+eclipse.buildId=Version 1.7.0
+java.version=11.0.10
+java.vendor=AdoptOpenJDK
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-02-23 07:47:46.350
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-02-23 07:47:46.442
+!MESSAGE Log4j initialized with config file G:\STM32\DAY5\.metadata\.log4j.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-02-23 07:47:51.186
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-23 08:06:01.719
+!MESSAGE Indexed 'Bai6' (3 sources, 53 headers) in 1.02 sec: 1,964 declarations; 2,810 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-23 08:07:46.960
+!MESSAGE Indexed 'Bai6' (3 sources, 53 headers) in 0.235 sec: 1,964 declarations; 2,810 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-23 08:14:38.669
+!MESSAGE Indexed 'Bai6' (3 sources, 53 headers) in 0.249 sec: 1,964 declarations; 2,810 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-23 08:15:17.574
+!MESSAGE Indexed 'Bai6' (3 sources, 53 headers) in 0.228 sec: 1,964 declarations; 2,810 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.042%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-23 08:15:21.474
+!MESSAGE Indexed 'Bai6' (7 sources, 63 headers) in 0.606 sec: 3,385 declarations; 6,512 references; 0 unresolved inclusions; 2 syntax errors; 2 unresolved names (0.02%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-02-23 08:55:30.088
+!MESSAGE Indexed 'Bai6' (7 sources, 64 headers) in 0.545 sec: 3,477 declarations; 6,755 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.02%)
