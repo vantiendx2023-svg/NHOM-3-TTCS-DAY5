@@ -5,16 +5,21 @@
 
 # Add inputs and outputs from these tool invocations to the build variables 
 C_SRCS += \
+G:/THCS\ C/TAI\ LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c \
 G:/THCS\ C/TAI\ LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.c 
 
 OBJS += \
+./SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.o \
 ./SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.o 
 
 C_DEPS += \
+./SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.d \
 ./SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.d 
 
 
 # Each subdirectory must supply rules for building sources it contributes
+SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.o: G:/THCS\ C/TAI\ LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.c SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/subdir.mk
+	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"G:/STM32/DAY5/Bai6/Inc" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
 SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.o: G:/THCS\ C/TAI\ LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.c SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/subdir.mk
 	arm-none-eabi-gcc "$<" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"G:/STM32/DAY5/Bai6/Inc" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"G:/THCS C/TAI LIEU/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"$(@:%.o=%.d)" -MT"$@" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "$@"
 

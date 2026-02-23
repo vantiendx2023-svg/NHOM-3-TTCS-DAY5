@@ -1,4 +1,5 @@
 "./SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Source/system_stm32f4xx.o"
+"./SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_gpio.o"
 "./SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/src/stm32f401re_rcc.o"
 "./SDK_1.0.3_NUCLEO-F401RE/shared/Utilities/buff.o"
 "./SDK_1.0.3_NUCLEO-F401RE/shared/Utilities/utilities.o"
